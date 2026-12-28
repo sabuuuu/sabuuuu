@@ -1,185 +1,83 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a1f1a,50:3d2b1f,100:1a1a1a&height=180&section=header&reversal=true&animation=fadeIn&text=SABRINA%20YAFA&fontColor=eeeeee&fontSize=42&fontAlignY=40&desc=Full-Stack%20Engineer%20%7C%20Odoo%20%26amp%3B%20Automation&descAlignY=58&descSize=18&descColor=b5956a" />
-</div>
+<a href="https://sabrinayafa.vercel.app/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-small.svg">
+    <img src="assets/hero.svg" width="100%" alt="A small green desktop. In the main window: Hi, I'm Sabrina. I build web and mobile apps, and the tools that keep a business running. Next to it, a window with three flowers growing.">
+  </picture>
+</a>
 
-<div align="center">
+<h3 align="center">
+  <a href="https://sabrinayafa.vercel.app/">Portfolio</a> &nbsp;✿&nbsp;
+  <a href="https://www.linkedin.com/in/yafasabrina00">LinkedIn</a> &nbsp;✿&nbsp;
+  <a href="mailto:yafasabb@gmail.com">Email</a>
+</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B5956A&center=true&vCenter=true&width=600&lines=+Building+end-to-end+systems+that+solve+real+problems;ERP+integration+%C2%B7+automation+%C2%B7+web+%26+mobile;From+a+messy+Excel+sheet+to+a+working+product" alt="Typing SVG" />
+I'm a full-stack engineer in Algiers. At work I lead the development of an internal ERP for finance and automation, with Next.js and NestJS. The rest of the time I build things like the ones below. Click a window to open it.
 
-<br/>
+## Open windows
 
-[![portfolio](https://img.shields.io/badge/◆_PORTFOLIO-2a1f1a?style=for-the-badge&labelColor=0d0d0d)](https://sabrinayafa.vercel.app/)
-[![linkedin](https://img.shields.io/badge/◆_LINKEDIN-2a1f1a?style=for-the-badge&labelColor=0d0d0d)](https://linkedin.com/in/yafasabrina00)
-[![email](https://img.shields.io/badge/◆_EMAIL-2a1f1a?style=for-the-badge&labelColor=0d0d0d)](mailto:sabrinayafa00@gmail.com)
+<p align="center">
+  <a href="https://smart-pantry-sigma.vercel.app/"><img src="assets/pantry.webp" width="400" alt="Smart Pantry: can I cook tonight, or do I stop at the shop?"></a>
+  <a href="https://idunno-ecru.vercel.app/"><img src="assets/idunno.webp" width="400" alt="Idonnu: five questions, one film. Looks like Windows 98."></a>
+  <a href="https://github.com/sabuuuu/wait-out"><img src="assets/pausy.webp" width="400" alt="Pausy: makes you wait before you buy it."></a>
+  <a href="https://dyecode.vercel.app/"><img src="assets/dyecode.webp" width="400" alt="Dyecode: what that dye will really do to your hair."></a>
+  <a href="https://github.com/sabuuuu/biotime-odoo-connector"><img src="assets/shift.webp" width="400" alt="BioTime to Odoo: turns badge scans into working days."></a>
+  <a href="https://github.com/sabuuuu/odoo_prospection"><img src="assets/prospect.webp" width="400" alt="Restaurant leads: finds restaurants and fills the CRM."></a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=sabuuuu&label=PROFILE%20VIEWS&color=2a1f1a&style=for-the-badge" />
+<p align="center">
+  <b>Source code:</b>
+  <a href="https://github.com/sabuuuu/smart-pantry">Smart Pantry</a>,
+  <a href="https://github.com/sabuuuu/idunno.exe">Idonnu</a>,
+  <a href="https://github.com/sabuuuu/wait-out">Pausy</a>,
+  <a href="https://github.com/sabuuuu/Dyecode">Dyecode</a>,
+  <a href="https://github.com/sabuuuu/biotime-odoo-connector">BioTime to Odoo</a>,
+  <a href="https://github.com/sabuuuu/odoo_prospection">Restaurant leads</a>
+</p>
 
-</div>
+## Folders
 
-<br/>
+<details>
+<summary><b>toolbox</b></summary>
+<br>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tools-small.svg">
+  <img src="assets/tools.svg" width="100%" alt="Web: TypeScript, React, Next.js, TanStack, Tailwind CSS. Mobile: React Native, Expo, Flutter. Backend: NestJS, Python, FastAPI, PostgreSQL, Supabase, Prisma, Drizzle, Redis, Laravel. AI: Claude API, OpenAI API, PyTorch, scikit-learn. Business: Odoo, Docker, GitHub Actions.">
+</picture>
+</details>
 
----
+<details>
+<summary><b>more-projects</b></summary>
+<br>
 
-<br/>
+- [Agora](https://github.com/sabuuuu/agora): a social network where nobody sees the likes, not even you
+- [Memori](https://github.com/sabuuuu/reminder): reminds you to review things just before you forget them
+- [LifeDrop](https://github.com/sabuuuu/lifeDrop): finds blood donors in each Algerian province
+- [Linguo](https://italian-quizz.vercel.app/): one Italian grammar rule a day
 
-## ⟡ What I do
+</details>
 
-<div align="center">
+<details>
+<summary><b>do-not-open</b></summary>
+<br>
 
-| 🧩 ERP & Workflow Automation | 💻 Full-Stack & Mobile | 🤖 Applied AI & Intelligence |
-|:---:|:---:|:---:|
-| Tailored Odoo modules, XML-RPC & REST bridges | End-to-end web apps with Next.js, React & NestJS | Production LLM pipelines, agents & automated briefings |
-| Replacing manual bottlenecks with resilient background sync | Cross-platform mobile development with Flutter | Domain-specific deep learning & diagnostic pipelines |
+You opened it. Fine, here are the silly ones:
 
-</div>
+- [Date Me Please](https://date-me-please.vercel.app): very useful on Valentine's Day
+- [Running Dude](https://github.com/sabuuuu/running-dude): a dude. He runs. Made with pygame
+- [Nexus City](https://nexus-ten-rho.vercel.app): an idle game about a neon city full of superheroes
 
-<br/>
+</details>
 
----
+<details>
+<summary><b>about-me.txt</b></summary>
+<br>
 
-<br/>
+- Master's degree in software engineering, thesis graded 18/20
+- I speak Arabic, French and English
+- Happy to talk about a job, a project or your badge reader: [yafasabb@gmail.com](mailto:yafasabb@gmail.com)
 
-```ts
-const sabrina = {
-  role:       "Full-Stack Engineer & Automation Architect",
-  focus:      ["ERP Architecture (Odoo)", "Workflow & Data Automation", "Applied AI Pipelines"],
-  code:       ["TypeScript", "Python", "SQL", "Dart", "PHP"],
-  spoken:     ["English (Fluent)", "French (Bilingual)", "Arabic (Native)"],
-  thesis:     { score: "18/20", field: "Software Engineering" },
-  motto:      "Transforming complex manual operations into resilient, self-healing systems",
-  status:     "open for freelance, consulting & remote engineering contracts",
-} as const;
-```
+</details>
 
-<br/>
+<br>
 
----
-
-<br/>
-
-## ⟡ Stack
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**Languages & Frameworks**
-<br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=3178c6)
-![Python](https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=3776AB)
-![Odoo](https://img.shields.io/badge/Odoo-0d0d0d?style=flat-square&logo=odoo&logoColor=714B67)
-![Next.js](https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=61DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-0d0d0d?style=flat-square&logo=nestjs&logoColor=e0234e)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d0d0d?style=flat-square&logo=fastapi&logoColor=009688)
-![Flutter](https://img.shields.io/badge/Flutter-0d0d0d?style=flat-square&logo=flutter&logoColor=54C5F8)
-![Dart](https://img.shields.io/badge/Dart-0d0d0d?style=flat-square&logo=dart&logoColor=0175C2)
-![PHP](https://img.shields.io/badge/PHP-0d0d0d?style=flat-square&logo=php&logoColor=8892BE)
-![Laravel](https://img.shields.io/badge/Laravel-0d0d0d?style=flat-square&logo=laravel&logoColor=FF2D20)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0d0d0d?style=flat-square&logo=tailwindcss&logoColor=38B2AC)
-
-<br/>
-
-**AI, Data & Infrastructure**
-<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-0d0d0d?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=336791)
-![Redis](https://img.shields.io/badge/Redis-0d0d0d?style=flat-square&logo=redis&logoColor=DC382D)
-![Prisma](https://img.shields.io/badge/Prisma-0d0d0d?style=flat-square&logo=prisma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=2496ED)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d0d0d?style=flat-square&logo=github-actions&logoColor=2088FF)
-![Linux](https://img.shields.io/badge/Linux-0d0d0d?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0d0d0d?style=flat-square&logo=git&logoColor=F05032)
-![Postman](https://img.shields.io/badge/Postman-0d0d0d?style=flat-square&logo=postman&logoColor=FF6C37)
-
-</td>
-<td valign="top" width="50%">
-
-**GitHub Stats**
-<br/>
-<img src="https://github-stats-extended.vercel.app/api?username=sabuuuu&show_icons=true&hide_border=true&theme=dark&bg_color=0d0d0d&title_color=b5956a&icon_color=b5956a&text_color=eeeeee" width="100%"/>
-
-**Streak**
-<br/>
-<img src="https://streak-stats.demolab.com?user=sabuuuu&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D&background=0d0d0d&ring=b5956a&fire=b5956a&currStreakLabel=b5956a&sideNums=eeeeee&currStreakNum=eeeeee&sideLabels=666666&dates=444444" width="100%"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-<br/>
-
-## ⟡ Featured builds
-
-<table>
-<tr>
-<td colspan="3" valign="top">
-
-### 🚀 Automated B2B Prospecting — Odoo CRM
-
-Autonomous pipeline for detecting, qualifying, and enriching B2B leads, featuring bidirectional synchronization with Odoo CRM (`crm.lead` + `res.partner`).
-<br/><br/>
-Multi-source lead ingestion (public APIs, web enrichment), high-value target filtering, AI-generated sales briefings (Claude) prior to meetings, and automated population of custom Odoo Studio fields. Runs autonomously every night via GitHub Actions.
-<br/><br/>
-`Python` `Odoo API` `Claude API` `GitHub Actions` `Retry & resilient HTTP sessions`
-
-</td>
-</tr>
-<tr>
-<td colspan="3"><br/></td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-**🩻 Clinical Diagnostic Platform**
-<br/>
-Deep learning pipeline for DICOM medical imaging analysis, integrated into a clinical platform generating AI diagnostic reports submitted to physician validation.
-<br/>
-`PyTorch` `MONAI` `FastAPI` `NestJS`
-
-</td>
-<td width="33%" valign="top">
-
-**🧠 Memori**
-<br/>
-Spaced-repetition mobile app based on the Ebbinghaus forgetting curve — automatic review scheduling.
-<br/>
-`Flutter` `Spaced repetition`
-
-</td>
-<td width="33%" valign="top">
-
-**⏱️ BioTime-Odoo Connector**
-<br/>
-Idempotent synchronization bridge between ZKTeco biometric attendance terminals and Odoo (`hr.attendance`) — smart shift pairing & Excel audit engine.
-<br/>
-`Python` `Odoo XML-RPC` `BioTime REST API`
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<sub>full case studies & more on the <a href="https://sabrinayafa.vercel.app/">portfolio</a></sub>
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<div align="center">
-
-*ERP integrations & business automation &nbsp;·&nbsp; end-to-end product engineering &nbsp;·&nbsp; comfortable dropping into existing codebases*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a1f1a,50:3d2b1f,100:1a1a1a&height=100&section=footer&reversal=true" />
-
-</div>
-
+<img src="assets/footer.svg" width="100%" alt="A flower rolling along a dotted path. Thanks for stopping by.">
