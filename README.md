@@ -11,7 +11,11 @@
   <a href="mailto:yafasabb@gmail.com">Email</a>
 </h3>
 
-I'm a full-stack engineer in Algiers. At work I lead the development of an internal ERP for finance and automation, with Next.js and NestJS. The rest of the time I build things like the ones below. Click a window to open it.
+I'm a software engineer from Algeria, and I like turning everyday annoyances into apps: not knowing what to cook, buying things too fast, spending longer choosing a film than watching it.
+
+I enjoy the whole job, from the database to the last button, and I like landing in a subject I know nothing about. So far that has meant sheep farming, neurology, hair dye and Italian grammar. I speak Arabic, French and English, and I'll happily add flowers to a user interface if nobody stops me.
+
+Have a look around, and click a window to open it.
 
 ## Open windows
 
@@ -73,7 +77,7 @@ You opened it. Fine, here are the silly ones:
 <br>
 
 - Master's degree in software engineering, thesis graded 18/20
-- I speak Arabic, French and English
+- Based in Algiers, leading the development of an internal ERP with Next.js and NestJS
 - Happy to talk about a job, a project or your badge reader: [yafasabb@gmail.com](mailto:yafasabb@gmail.com)
 
 </details>
